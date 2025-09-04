@@ -1,0 +1,32 @@
+{
+    "AMES": {
+        "models": ["GCN", "PNA", "GIN", "ID_GIN", "SubgraphGNN"],
+        "model_means": [2.743021, 1.892126, 1.893347, 2.649816, 2.373954],
+        "model_variances": [34.20312518, 0.83686001, 0.58784869, 2.46346912, 4.15225815],
+        "block_variance": 0.87804650
+    },
+    "ESOL": {
+        "models": ["GCN", "PNA", "GIN", "ID_GIN", "SubgraphGNN"],
+        "model_means": [1.710418, 1.782091, 1.737654, 1.846869, 1.457846],
+        "model_variances": [0.48714515, 0.85577393, 0.85350660, 0.52353986, 0.41694440],
+        "block_variance": 0.15557882
+    },
+    "Lipophilicity": {
+        "models": ["GCN", "PNA", "GIN", "ID_GIN", "SubgraphGNN"],
+        "model_means": [1.928178, 2.032115, 1.990993, 1.987181, 1.483634],
+        "model_variances": [0.17817480, 0.15884477, 0.24201749, 0.14976502, 0.11495295],
+        "block_variance": 0.02492479
+    },
+    "QM9": {
+        "models": ["GCN", "PNA", "GIN", "ID_GIN"],
+        "model_means": [2.178703, 2.100761, 2.480520, 1.775112],
+        "model_variances": [0.13295025, 0.24250073, 1.90351235, 0.26295012],
+        "block_variance": 0.14401867
+    },
+    "ZINC250k": {
+        "models": ["GCN", "PNA", "GIN", "ID_GIN"],
+        "model_means": [6.981705, 5.640629, 5.392899, 4.634466],
+        "model_variances": [0.94894947, 0.97516250, 1.29360621, 0.84814072],
+        "block_variance": 0.36820760
+    }
+}

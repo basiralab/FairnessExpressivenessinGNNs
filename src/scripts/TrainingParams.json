@@ -1,0 +1,47 @@
+{
+    "ames": {
+        "lr": 0.01,
+        "weight_decay": 1e-5,
+        "batch_size": 1028,
+        "epochs": 600,
+        "patience": 300,
+        "scheduler_factor": 0.85,
+        "scheduler_patience": 10
+    },
+    "esol": {
+        "lr": 0.01,
+        "weight_decay": 1e-5,
+        "batch_size": 1028,
+        "epochs": 600,
+        "patience": 300,
+        "scheduler_factor": 0.98,
+        "scheduler_patience": 25
+    },
+    "lipophilicity": {
+        "lr": 0.01,
+        "weight_decay": 1e-5,
+        "batch_size": 128,
+        "epochs": 500,
+        "patience": 50,
+        "scheduler_factor": 0.65,
+        "scheduler_patience": 10
+    },
+    "qm9": {
+        "lr": 0.001,
+        "weight_decay": 1e-5,
+        "batch_size": 1028,
+        "epochs": 3000,
+        "patience": 300,
+        "scheduler_factor": 0.75,
+        "scheduler_patience": 10
+    },
+    "zinc": {
+        "lr": 0.01,
+        "weight_decay": 1e-5,
+        "batch_size": 1028,
+        "epochs": 600,
+        "patience": 300,
+        "scheduler_factor": 0.85,
+        "scheduler_patience": 10
+    }
+}

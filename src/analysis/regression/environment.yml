@@ -1,0 +1,23 @@
+name: mixed-models
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy>=1.21,<1.24
+  - pandas>=1.4,<2.0
+  - scipy>=1.8,<1.11
+  - statsmodels>=0.13
+  - pymc=4.4.0
+  - aesara>=2.8,<2.10
+  - arviz>=0.13,<0.16
+  - mkl-service
+  - numba>=0.55
+  - jax
+  - jaxlib
+  - jupyter
+  - ipykernel
+  - jupyterlab
+  - matplotlib>=3.5
+  - seaborn>=0.11
+  - ipython

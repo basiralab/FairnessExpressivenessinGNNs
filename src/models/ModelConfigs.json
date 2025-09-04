@@ -1,0 +1,101 @@
+{
+    "gin": {
+        "class_name": "GIN",
+        "params": {
+            "zinc": {"hid_dim": 55,  "num_layers": 6, "readout": "jk",   "residual": true},
+            "ames": {"hid_dim": 148, "num_layers": 4, "readout": "last", "residual": false},
+            "esol": {"hid_dim": 246, "num_layers": 4, "readout": "last", "residual": false},
+            "lipophilicity": {"hid_dim": 246, "num_layers": 6, "readout": "last", "residual": false},
+            "qm9": {"hid_dim": 300,  "num_layers": 5, "readout": "last", "residual": false}
+        }
+    },
+    "gcn": {
+        "class_name": "GCN",
+        "params": {
+            "zinc": {"hid_dim": 128, "num_layers": 7},
+            "ames": {"hid_dim": 656, "num_layers": 5},
+            "esol": {"hid_dim": 395, "num_layers": 4},
+            "lipophilicity": {"hid_dim": 65, "num_layers": 5},
+            "qm9": {"hid_dim": 300, "num_layers": 6}
+        }
+    },
+    "id_gin": {
+        "class_name": "ID_GIN",
+        "params": {
+            "zinc": {"hid_dim": 128, "num_layers": 6, "id_dim": 32},
+            "ames": {"hid_dim": 382, "num_layers": 4, "id_dim": 32},
+            "esol": {"hid_dim": 306, "num_layers": 4, "id_dim": 32},
+            "lipophilicity": {"hid_dim": 200, "num_layers": 6, "id_dim": 32},
+            "qm9": {"hid_dim": 300, "num_layers": 5, "id_dim": 32}
+        }
+    },
+    "pna": {
+        "class_name": "PNA",
+        "params": {
+            "zinc": {
+                "hid_dim": 64, 
+                "num_layers": 4,
+                "aggregators": ["sum", "mean", "min", "max", "var", "std"],
+                "scalers": ["identity", "amplification", "attenuation", "linear", "inverse_linear"],
+                "norm_type": "batch",
+                "pooling_type": "add",
+                "residual_type": "post",
+                "use_post_norm": false,
+                "towers": 4
+            },
+            "ames": {
+                "hid_dim": 64, 
+                "num_layers": 4,
+                "aggregators": ["sum", "mean", "min", "max"],
+                "scalers": ["identity", "amplification", "attenuation", "linear", "inverse_linear"],
+                "norm_type": "graph",
+                "pooling_type": "mean",
+                "residual_type": "pre",
+                "use_post_norm": true,
+                "post_norm_type": "layer",
+                "towers": 4
+            },
+            "esol": {
+                "hid_dim": 64, 
+                "num_layers": 4,
+                "aggregators": ["sum", "mean", "min", "max", "var", "std"],
+                "scalers": ["identity", "amplification", "attenuation", "linear", "inverse_linear"],
+                "norm_type": "batch",
+                "pooling_type": "add",
+                "residual_type": "post",
+                "use_post_norm": false,
+                "towers": 4
+            },
+            "lipophilicity": {
+                "hid_dim": 64, 
+                "num_layers": 4,
+                "aggregators": ["sum", "mean", "min", "max", "var", "std"],
+                "scalers": ["identity", "amplification", "attenuation", "linear", "inverse_linear"],
+                "norm_type": "batch",
+                "pooling_type": "add",
+                "residual_type": "post",
+                "use_post_norm": false,
+                "towers": 4
+            },
+            "qm9": {
+                "hid_dim": 64, 
+                "num_layers": 4,
+                "aggregators": ["sum", "mean", "min", "max", "var", "std"],
+                "scalers": ["identity", "amplification", "attenuation", "linear", "inverse_linear"],
+                "norm_type": "batch",
+                "pooling_type": "add",
+                "residual_type": "post",
+                "use_post_norm": false,
+                "towers": 4
+            }
+        }
+    },
+    "subgraphgnn": {
+        "class_name": "SubgraphGNN",
+        "params": {
+            "ames": {"hid_dim": 300, "num_layers": 5},
+            "esol": {"hid_dim": 300, "num_layers": 2},
+            "lipophilicity": {"hid_dim": 300, "num_layers": 4}
+        }
+    }
+}
