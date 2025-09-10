@@ -9,7 +9,10 @@ This repository is part of a report for a MSc thesis at Imperial College. The ai
 > 
 > BASIRA Lab, Imperial-X, and Imperial College London Department of Computing
 >
-> **Abstract:** *TODO*
+> **Abstract:** *Graph Neural Network (GNN) research has predominantly studied architectural expressiveness and fairness concerns as separate domains, yet to the best of our knowledge no work has investigated the intersection of the two. This gap is important for fairness literature as highly expressive architectures, from the $k$-WL hierarchy, could have inadvertent fairness implications on studies or deployments. 
+We investigate whether higher theoretical expressiveness in GNN architectures leads to more biases (or improvements) in outcomes. This study was conducted on molecular datasets with a novel definition of scaffold fairness, which quantifies prediction disparities across Bemis-Murcko scaffold groups to capture biases between molecular frameworks. We used statistical tests and regression models across five molecular datasets and five architectures spanning different $k$-WL expressiveness levels to address the gap in the literature.
+Our results reveal three distinct patterns in the expressiveness-fairness relationship. First, some datasets show consistent fairness improvements on every expressiveness step of the $k$-WL hierarchy, showing up to 35.65\% reduction in unfairness. The second pattern was observed in datasets that exhibited fairness gains only at the highest expressiveness level, with lower expressiveness architectures performing similarly to baselines. The third pattern emerged in classification tasks that initially showed expressiveness harming fairness due to group-wise prediction overconfidence; nevertheless, post-hoc calibrations eliminated these disparities.
+Our findings demonstrate that architectural choices systematically affect fairness observations, with effects varying substantially across datasets. This points to future research on graph fairness to consider not only bias mitigation techniques in their studies, but also underlying architecture choices.*
 
 
 ---
@@ -173,3 +176,4 @@ python ./src/analysis/regression/MixedModelsAnalysis.py [options]
 For small datasets like ESOL and AMES the requirements is that you have at least 8GB of GPU memory if you are not running subgraph based models.
 To run subgraph models on the datasets AMES, ESOL, and Lipophilicity you will need at the very least 24GB. 
 For ZINC and QM9 you will need 48GB to run subgraph models. All other models can run on 24GB.
+
